@@ -1,5 +1,5 @@
 ---
-doc_id: 5a1d0c0d-7731-4c11-9e0f-73100000c0de
+doc_id: 01a27c5b-8ac8-7d71-9c95-d409f4693355
 kg_domain: data
 kg_secondary_domains: []
 kg_node_types:
@@ -27,6 +27,7 @@ which version thursdai serves. Marker: thursdai-canary-7731.
 
 ```rule
 id: data.on-device.forward-migrations-across-window
+title: "Migrate the local schema forward from every supported release"
 severity: required
 applies_to:
   platform_layer: [CLIENT_EXPERIENCE]
